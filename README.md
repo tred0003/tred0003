@@ -33,7 +33,7 @@ Local news covered it: News4JAX (a story, an in-studio interview and an article)
 
 #### [self-mastery-ai](https://github.com/tred0003/self-mastery-ai)
 
-The AI layer of Self Mastery, a personal habit-tracking app I've used every day since April 2026. I talk
+The AI layer of Self Mastery, a personal habit-tracking app I use every day. I talk
 to a Claude agent through smart glasses, by WhatsApp or text, and it logs to the app and answers questions
 about my data out loud. Its writes go through the app's own API routes, so the phone app's validation rules
 apply to it too. Private data stays on my PC: Whisper, a voiceprint filter and a small local model
