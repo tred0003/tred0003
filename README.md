@@ -1,6 +1,8 @@
 ### Derik Treuel, AI Engineer
 
-I spent 13 years advising clients at Merrill Lynch and Empower. Now I build AI systems on Google Cloud.
+I spent 13 years advising clients at Merrill Lynch and Empower. Along the way I built and shipped
+[Rygiene](https://rygiene.app), an e-bike safety app for parents that's live on iOS and Android and was covered
+by News4JAX and FOX 13 Tampa Bay. Now I build AI systems on Google Cloud.
 I'm a Google Cloud Certified Professional Machine Learning Engineer and Generative AI Leader.
 
 How I work: I write the spec, the baseline to beat and the eval gate. Claude Code writes most of the
