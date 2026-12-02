@@ -30,3 +30,12 @@ private because it's a business, but I'm happy to walk through it.
 
 Local news covered it: News4JAX (a story, an in-studio interview and an article) and FOX 13 Tampa Bay.
 [Press](https://rygiene.app/press.html)
+
+#### [self-mastery-ai](https://github.com/tred0003/self-mastery-ai)
+
+The AI layer of Self Mastery, a personal habit-tracking app I've used every day since April 2026. I talk
+to a Claude agent through smart glasses, by WhatsApp or text, and it logs to the app and answers questions
+about my data out loud. Its writes go through the app's own API routes, so the phone app's validation rules
+apply to it too. Private data stays on my PC: Whisper, a voiceprint filter and a small local model
+(gemma3:4b) handle journal entries and anything with someone else's voice, so they never reach a cloud model.
+The full app is private; this repo is every piece that calls a model, with 41 offline tests.
